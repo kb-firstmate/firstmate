@@ -1,0 +1,27 @@
+Firstmate ee0218765f047688716a9a6be27ce10a699ea279
+codex-cli 0.166.0 | tmux 3.6 | treehouse v2.3.0
+/tmp/fm-lab.CX3YDt
+scaffolded: /tmp/fm-lab.CX3YDt/data/scratch-lost-pool/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.CX3YDt
+notice: scratch-lost-pool ships mode=local-only while the standing posture for pool-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-lost-pool harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-lost-pool worktree=/var/tmp/treehouse/.treehouse/pool-probe-525efa/1/pool-probe
+• Local scratch verification is ready.
+  fixture default · ~/treehouse/.treehouse/pool-probe-525efa/1/pool-probe
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.CX3YDt
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for scratch-lost-pool: 617 1533
+teardown: force-killing leaked worktree process(es) for scratch-lost-pool: 617
+🌳 Worktree returned to pool.
+warning: treehouse return left pool slot 1 (/var/tmp/treehouse/.treehouse/pool-probe-525efa/1/pool-probe) dirty or unverified; the pool lost this slot. Remaining paths:
+  cannot verify: the copy is missing or not a readable git worktree after return
+Backlog: scratch-lost-pool just finished (this home keeps no markdown backlog at /tmp/fm-lab.CX3YDt/data/backlog.md). Update /tmp/fm-lab.CX3YDt/data/backlog.md - move scratch-lost-pool to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown scratch-lost-pool finished its cleanup and removed its task record, but a returned pool slot did not come back clean (see the warning above); clear those paths so the pool can reuse the slot
+Teardown exit: 4
+Git discovered enclosing root after slot identity disappeared: /var/tmp/treehouse
+retained pool probe

@@ -1,0 +1,48 @@
+Firstmate ee0218765f047688716a9a6be27ce10a699ea279
+codex-cli 0.166.0 | tmux 3.6 | treehouse v2.3.0
+/tmp/fm-lab.EdndU8
+t3 v0.1.0
+{
+  "ok": true,
+  "serverVersion": "0.1.0",
+  "access": "full-access"
+}
+{
+  "ok": true,
+  "serverVersion": "0.1.0",
+  "telemetry": "off"
+}
+{"driverKind":"codex","models":["gpt-6.1-sol","gpt-6-astra","gpt-6-sol","gpt-6-luna","gpt-5.6-sol","gpt-6.1-terra","gpt-5.6-terra","gpt-5.6-luna","gpt-5.5","fixture"],"constraints":[]}
+Catalog-selected model: gpt-5.6-sol
+scaffolded: /tmp/fm-lab.EdndU8/data/scratch-t3-thread/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.EdndU8
+notice: scratch-t3-thread ships mode=local-only while the standing posture for thread-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/treehouse/.treehouse/thread-probe-f1e84b/1/thread-probe. Run 'treehouse return ~/treehouse/.treehouse/thread-probe-f1e84b/1/thread-probe' to release it.
+spawned scratch-t3-thread harness=codex kind=ship mode=local-only yolo=off window=fm-scratch-t3-thread worktree=/var/tmp/treehouse/.treehouse/thread-probe-f1e84b/1/thread-probe
+Recorded tasktmp=/tmp/fm-lab.EdndU8/state/scratch/scratch-t3-thread
+{
+  "exists": true,
+  "status": "running",
+  "activeRunId": "run:thread:mcp%3Ad726f251-81f8-4492-a9fc-062f78ef0ab6:ordinal:1"
+}
+Native T3 provider: 1746 /var/tmp/treehouse/.treehouse/thread-probe-f1e84b/1/thread-probe
+T3-launched thread configuration:
+Live tool process: {"TMPDIR": "/tmp/fm-lab.EdndU8/state/scratch/scratch-t3-thread", "TMP": "/tmp/fm-lab.EdndU8/state/scratch/scratch-t3-thread", "TEMP": "/tmp/fm-lab.EdndU8/state/scratch/scratch-t3-thread", "GOTMPDIR": "/tmp/fm-lab.EdndU8/state/scratch/scratch-t3-thread/gotmp", "fixture": "/tmp/fm-lab.EdndU8/state/scratch/scratch-t3-thread/tmp9o1u0rrk", "cwd": "/var/tmp/treehouse/.treehouse/thread-probe-f1e84b/1/thread-probe"}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.EdndU8
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🌳 Worktree returned to pool.
+Backlog: scratch-t3-thread just finished (this home keeps no markdown backlog at /tmp/fm-lab.EdndU8/data/backlog.md). Update /tmp/fm-lab.EdndU8/data/backlog.md - move scratch-t3-thread to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: removed scratch /tmp/fm-lab.EdndU8/state/scratch/scratch-t3-thread
+teardown scratch-t3-thread complete (window mcp:d726f251-81f8-4492-a9fc-062f78ef0ab6, worktree /var/tmp/treehouse/.treehouse/thread-probe-f1e84b/1/thread-probe)
+{
+  "exists": true,
+  "archived": true
+}
+1796084525 removed /tmp/fm-lab.EdndU8/state/scratch/scratch-t3-thread

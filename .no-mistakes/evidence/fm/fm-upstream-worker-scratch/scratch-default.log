@@ -1,0 +1,32 @@
+Firstmate ee0218765f047688716a9a6be27ce10a699ea279
+codex-cli 0.166.0 | tmux 3.6 | treehouse v2.3.0
+/tmp/fm-lab.CkF7uB
+scaffolded: /tmp/fm-lab.CkF7uB/data/scratch-default-a/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.CkF7uB
+notice: scratch-default-a ships mode=local-only while the standing posture for probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-default-a harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-default-a worktree=/var/tmp/treehouse/.treehouse/probe-2c7498/1/probe
+• Local scratch verification is ready.
+  fixture default · ~/treehouse/.treehouse/probe-2c7498/1/probe
+Recorded tasktmp=/tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a
+Native Codex PID 1538 cwd /var/tmp/treehouse/.treehouse/probe-2c7498/1/probe
+TMPDIR=/tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a
+TMP=/tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a
+TEMP=/tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a
+GOTMPDIR=/tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a/gotmp
+mode 0700  /tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a
+mode 0700  /tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a/gotmp
+Python mkdtemp: /tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a/tmp0dkivx3p
+REFUSED: worktree /var/tmp/treehouse/.treehouse/probe-2c7498/1/probe has uncommitted changes.
+Exit: 1
+Dirty refusal retained task metadata and scratch file: validation payload
+Switched to a new branch 'fm/scratch-default-a'
+Landed local main 04f92e1 Synthetic worker change
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.CkF7uB
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+teardown: reaping leaked worktree process(es) for scratch-default-a: 617 1538
+teardown: force-killing leaked worktree process(es) for scratch-default-a: 617
+🌳 Worktree returned to pool.
+Backlog: scratch-default-a just finished (this home keeps no markdown backlog at /tmp/fm-lab.CkF7uB/data/backlog.md). Update /tmp/fm-lab.CkF7uB/data/backlog.md - move scratch-default-a to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: removed scratch /tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a
+teardown scratch-default-a complete (window primary:fm-scratch-default-a, worktree /var/tmp/treehouse/.treehouse/probe-2c7498/1/probe)
+1796083970 removed /tmp/fm-lab.CkF7uB/state/scratch/scratch-default-a

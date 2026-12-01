@@ -1,0 +1,40 @@
+Firstmate ee0218765f047688716a9a6be27ce10a699ea279
+codex-cli 0.166.0 | tmux 3.6 | treehouse v2.3.0
+/tmp/fm-lab.nw6Ezl
+Protected inode 4489473 at /mnt/fm-lab.nw6Ezl/data/preserve-me
+Protected inode 4489473 at /tmp/fm-lab.nw6Ezl/data/preserve-me
+Dispatch with an override inside a protected data directory through an alias
+scaffolded: /tmp/fm-lab.nw6Ezl/data/scratch-guard-data/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+error: unsafe task temp root /mnt/fm-lab.nw6Ezl/data/preserve-me; worker scratch must use a dedicated directory outside task data and project copies
+Exit: 1
+operator data fixture
+scaffolded: /tmp/fm-lab.nw6Ezl/data/scratch-guard-checkout/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+Dispatch with an override nested inside a separate checkout
+error: unsafe task temp root /tmp/sibling/fixtures; worker scratch must use a dedicated directory outside task data and project copies
+Exit: 1
+sibling file
+scaffolded: /tmp/fm-lab.nw6Ezl/data/scratch-guard-link/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+Dispatch with a planted gotmp symlink
+error: unsafe task temp root /tmp/fm-lab.nw6Ezl/state/scratch/scratch-guard-link/gotmp; worker scratch must use a dedicated directory outside task data and project copies
+Exit: 1
+scaffolded: /tmp/fm-lab.nw6Ezl/data/scratch-guard-teardown/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.nw6Ezl
+notice: scratch-guard-teardown ships mode=local-only while the standing posture for guard-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-guard-teardown harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-guard-teardown worktree=/var/tmp/treehouse/.treehouse/guard-probe-b98897/4/guard-probe
+Retire a worker whose saved record points to protected data
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.nw6Ezl
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for scratch-guard-teardown: 2860 3581
+teardown: force-killing leaked worktree process(es) for scratch-guard-teardown: 2860
+🌳 Worktree returned to pool.
+Backlog: scratch-guard-teardown just finished (this home keeps no markdown backlog at /tmp/fm-lab.nw6Ezl/data/backlog.md). Update /tmp/fm-lab.nw6Ezl/data/backlog.md - move scratch-guard-teardown to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: keeping scratch /mnt/fm-lab.nw6Ezl/data/preserve-me: unsafe scratch boundary
+teardown scratch-guard-teardown complete (window primary:fm-scratch-guard-teardown, worktree /var/tmp/treehouse/.treehouse/guard-probe-b98897/4/guard-probe)
+operator data fixture
+1796084259 kept /mnt/fm-lab.nw6Ezl/data/preserve-me: unsafe scratch boundary

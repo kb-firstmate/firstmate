@@ -1,0 +1,77 @@
+Firstmate ee0218765f047688716a9a6be27ce10a699ea279
+codex-cli 0.166.0 | tmux 3.6 | treehouse v2.3.0
+/tmp/fm-lab.55Bm5D
+scaffolded: /tmp/fm-lab.55Bm5D/data/fm-upstream-worker-scratch/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.55Bm5D
+notice: fm-upstream-worker-scratch ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned fm-upstream-worker-scratch harness=codex kind=ship mode=local-only yolo=off window=primary:fm-fm-upstream-worker-scratch worktree=/var/tmp/treehouse/.treehouse/sample-e28525/1/sample
+• Local scratch verification is ready.
+  fixture default · ~/treehouse/.treehouse/sample-e28525/1/sample
+Recorded tasktmp=/var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055
+Native Codex PID 1526 cwd /var/tmp/treehouse/.treehouse/sample-e28525/1/sample
+TMPDIR=/var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055
+TMP=/var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055
+TEMP=/var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055
+GOTMPDIR=/var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055/gotmp
+mode 0700  /var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055
+mode 0700  /var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055/gotmp
+Python mkdtemp: /var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055/tmpiq63fke5
+Chrome/138.0.7204.183 opened the local fixture tab
+Live Chromium SingletonSocket (105 bytes): /var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055/.org.chromium.Chromium.2cX5HB/SingletonSocket
+Chromium exit after shutdown: 0
+/tmp/fm-lab.1T1c90
+scaffolded: /tmp/fm-lab.1T1c90/data/fm-upstream-worker-scratch/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.1T1c90
+notice: fm-upstream-worker-scratch ships mode=local-only while the standing posture for fm-lab.1T1c90 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned fm-upstream-worker-scratch harness=codex kind=ship mode=local-only yolo=off window=primary:fm-fm-upstream-worker-scratch worktree=/var/tmp/treehouse/.treehouse/fm-lab.1T1c90-498fa0/1/fm-lab.1T1c90
+• Local scratch verification is ready.
+  fixture default · ~/treehouse/.treehouse/fm-lab.1T1c90-498fa0/1/fm-lab.1T1c90
+Recorded tasktmp=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+Native Codex PID 3150 cwd /var/tmp/treehouse/.treehouse/fm-lab.1T1c90-498fa0/1/fm-lab.1T1c90
+TMPDIR=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+TMP=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+TEMP=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+GOTMPDIR=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d/gotmp
+mode 0700  /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+mode 0700  /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d/gotmp
+Python mkdtemp: /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d/tmpjpg0ng1x
+Same ID, independent home directories: /var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055 and /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.55Bm5D
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for fm-upstream-worker-scratch: 617 1526
+teardown: force-killing leaked worktree process(es) for fm-upstream-worker-scratch: 617
+🌳 Worktree returned to pool.
+Backlog: fm-upstream-worker-scratch just finished (this home keeps no markdown backlog at /tmp/fm-lab.55Bm5D/data/backlog.md). Update /tmp/fm-lab.55Bm5D/data/backlog.md - move fm-upstream-worker-scratch to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: removed scratch /var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055
+teardown fm-upstream-worker-scratch complete (window primary:fm-fm-upstream-worker-scratch, worktree /var/tmp/treehouse/.treehouse/sample-e28525/1/sample)
+1796083977 removed /var/tmp/fm-scratch/fm-upstream-worker-scratch+d6700e799055
+First teardown preserved the other active worker: second home sentinel
+Native Codex PID 3150 cwd /var/tmp/treehouse/.treehouse/fm-lab.1T1c90-498fa0/1/fm-lab.1T1c90
+TMPDIR=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+TMP=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+TEMP=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+GOTMPDIR=/var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d/gotmp
+mode 0700  /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+mode 0700  /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d/gotmp
+Python mkdtemp: /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d/tmpqkiizmpk
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.1T1c90
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for fm-upstream-worker-scratch: 2426 3150
+teardown: force-killing leaked worktree process(es) for fm-upstream-worker-scratch: 2426
+🌳 Worktree returned to pool.
+Backlog: fm-upstream-worker-scratch just finished (this home keeps no markdown backlog at /tmp/fm-lab.1T1c90/data/backlog.md). Update /tmp/fm-lab.1T1c90/data/backlog.md - move fm-upstream-worker-scratch to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: removed scratch /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d
+teardown fm-upstream-worker-scratch complete (window primary:fm-fm-upstream-worker-scratch, worktree /var/tmp/treehouse/.treehouse/fm-lab.1T1c90-498fa0/1/fm-lab.1T1c90)
+1796083980 removed /var/tmp/fm-scratch/fm-upstream-worker-scratch+1cd41764223d

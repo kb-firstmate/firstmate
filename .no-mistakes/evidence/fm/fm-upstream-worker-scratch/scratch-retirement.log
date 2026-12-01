@@ -1,0 +1,132 @@
+Firstmate ee0218765f047688716a9a6be27ce10a699ea279
+codex-cli 0.166.0 | tmux 3.6 | treehouse v2.3.0
+/tmp/fm-lab.m6eqfE
+scaffolded: /tmp/fm-lab.m6eqfE/data/scratch-busy-cwd/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+notice: scratch-busy-cwd ships mode=local-only while the standing posture for holder-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-busy-cwd harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-busy-cwd worktree=/var/tmp/treehouse/.treehouse/holder-probe-710742/1/holder-probe
+• Local scratch verification is ready.
+  fixture default · ~/treehouse/.treehouse/holder-probe-710742/1/holder-probe
+lsof evidence from cwd holder PID 1669
+lsof: WARNING: can't stat() mqueue file system /dev/mqueue
+      Output information may be incomplete.
+lsof: WARNING: can't stat() hugetlbfs file system /dev/hugepages
+      Output information may be incomplete.
+fcwd
+n/tmp/fm-lab.m6eqfE/state/scratch/scratch-busy-cwd
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for scratch-busy-cwd: 617 1527
+teardown: force-killing leaked worktree process(es) for scratch-busy-cwd: 617
+🌳 Worktree returned to pool.
+Backlog: scratch-busy-cwd just finished (this home keeps no markdown backlog at /tmp/fm-lab.m6eqfE/data/backlog.md). Update /tmp/fm-lab.m6eqfE/data/backlog.md - move scratch-busy-cwd to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: keeping scratch /tmp/fm-lab.m6eqfE/state/scratch/scratch-busy-cwd: in use by a process
+teardown scratch-busy-cwd complete (window primary:fm-scratch-busy-cwd, worktree /var/tmp/treehouse/.treehouse/holder-probe-710742/1/holder-probe)
+cwd survives teardown
+1796084204 kept /tmp/fm-lab.m6eqfE/state/scratch/scratch-busy-cwd: in use by a process
+scaffolded: /tmp/fm-lab.m6eqfE/data/scratch-busy-descriptor/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+notice: scratch-busy-descriptor ships mode=local-only while the standing posture for holder-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-busy-descriptor harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-busy-descriptor worktree=/var/tmp/treehouse/.treehouse/holder-probe-710742/1/holder-probe
+• Local scratch verification is ready.
+  fixture default · ~/treehouse/.treehouse/holder-probe-710742/1/holder-probe
+lsof evidence from descriptor holder PID 4189
+lsof: WARNING: can't stat() mqueue file system /dev/mqueue
+      Output information may be incomplete.
+lsof: WARNING: can't stat() hugetlbfs file system /dev/hugepages
+      Output information may be incomplete.
+fcwd
+n/tmp/fm-lab.m6eqfE/state/scratch/scratch-busy-descriptor/fixture
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for scratch-busy-descriptor: 3317 4039
+teardown: force-killing leaked worktree process(es) for scratch-busy-descriptor: 3317
+🌳 Worktree returned to pool.
+Backlog: scratch-busy-descriptor just finished (this home keeps no markdown backlog at /tmp/fm-lab.m6eqfE/data/backlog.md). Update /tmp/fm-lab.m6eqfE/data/backlog.md - move scratch-busy-descriptor to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: keeping scratch /tmp/fm-lab.m6eqfE/state/scratch/scratch-busy-descriptor: in use by a process
+teardown scratch-busy-descriptor complete (window primary:fm-scratch-busy-descriptor, worktree /var/tmp/treehouse/.treehouse/holder-probe-710742/1/holder-probe)
+descriptor survives teardown
+1796084212 kept /tmp/fm-lab.m6eqfE/state/scratch/scratch-busy-descriptor: in use by a process
+scaffolded: /tmp/fm-lab.m6eqfE/data/scratch-busy-escaped/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+notice: scratch-busy-escaped ships mode=local-only while the standing posture for holder-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-busy-escaped harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-busy-escaped worktree=/var/tmp/treehouse/.treehouse/holder-probe-710742/1/holder-probe
+• Local scratch verification is ready.
+  fixture default · ~/treehouse/.treehouse/holder-probe-710742/1/holder-probe
+lsof evidence from escaped holder PID 6710
+lsof: WARNING: can't stat() mqueue file system /dev/mqueue
+      Output information may be incomplete.
+lsof: WARNING: can't stat() hugetlbfs file system /dev/hugepages
+      Output information may be incomplete.
+fcwd
+n/var/tmp/\xc3\xa9quipe/scratch-busy-escaped+601789e87c68/fixture
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for scratch-busy-escaped: 5835 6558
+teardown: force-killing leaked worktree process(es) for scratch-busy-escaped: 5835
+🌳 Worktree returned to pool.
+Backlog: scratch-busy-escaped just finished (this home keeps no markdown backlog at /tmp/fm-lab.m6eqfE/data/backlog.md). Update /tmp/fm-lab.m6eqfE/data/backlog.md - move scratch-busy-escaped to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: keeping scratch /var/tmp/équipe/scratch-busy-escaped+601789e87c68: cannot prove unused (scratch path may be escaped by lsof)
+teardown scratch-busy-escaped complete (window primary:fm-scratch-busy-escaped, worktree /var/tmp/treehouse/.treehouse/holder-probe-710742/1/holder-probe)
+escaped survives teardown
+1796084219 kept /var/tmp/équipe/scratch-busy-escaped+601789e87c68: cannot prove unused (scratch path may be escaped by lsof)
+scaffolded: /tmp/fm-lab.m6eqfE/data/scratch-legacy-record/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+notice: scratch-legacy-record ships mode=local-only while the standing posture for holder-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-legacy-record harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-legacy-record worktree=/var/tmp/treehouse/.treehouse/holder-probe-710742/1/holder-probe
+Restoring a persisted legacy tasktmp=/tmp/fm-scratch-legacy-record
+During the live scanner rendezvous, task metadata was retired and scratch still existed
+Task metadata lock: state/.meta-scratch-legacy-record.lock/pid
+A real spawn of the same ID for a different project waited without creating an endpoint
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for scratch-legacy-record: 8373 9094
+teardown: force-killing leaked worktree process(es) for scratch-legacy-record: 8373
+🌳 Worktree returned to pool.
+Backlog: scratch-legacy-record just finished (this home keeps no markdown backlog at /tmp/fm-lab.m6eqfE/data/backlog.md). Update /tmp/fm-lab.m6eqfE/data/backlog.md - move scratch-legacy-record to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: removed scratch /tmp/fm-scratch-legacy-record
+teardown scratch-legacy-record complete (window primary:fm-scratch-legacy-record, worktree /var/tmp/treehouse/.treehouse/holder-probe-710742/1/holder-probe)
+1796084228 removed /tmp/fm-scratch-legacy-record
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+notice: scratch-legacy-record ships mode=local-only while the standing posture for contender-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-legacy-record harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-legacy-record worktree=/var/tmp/treehouse/.treehouse/contender-probe-4efa42/1/contender-probe
+Recorded tasktmp=/tmp/fm-lab.m6eqfE/state/scratch/scratch-legacy-record
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.m6eqfE
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for scratch-legacy-record: 11345 12122
+teardown: force-killing leaked worktree process(es) for scratch-legacy-record: 11345
+🌳 Worktree returned to pool.
+Backlog: scratch-legacy-record just finished (this home keeps no markdown backlog at /tmp/fm-lab.m6eqfE/data/backlog.md). Update /tmp/fm-lab.m6eqfE/data/backlog.md - move scratch-legacy-record to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: removed scratch /tmp/fm-lab.m6eqfE/state/scratch/scratch-legacy-record
+teardown scratch-legacy-record complete (window primary:fm-scratch-legacy-record, worktree /var/tmp/treehouse/.treehouse/contender-probe-4efa42/1/contender-probe)
+1796084234 removed /tmp/fm-lab.m6eqfE/state/scratch/scratch-legacy-record

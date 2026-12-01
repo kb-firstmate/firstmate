@@ -1,0 +1,39 @@
+Firstmate ee0218765f047688716a9a6be27ce10a699ea279
+codex-cli 0.166.0 | tmux 3.6 | treehouse v2.3.0
+/tmp/fm-lab.n9R5U4
+scaffolded: /tmp/fm-lab.n9R5U4/data/scratch-relaunch/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.n9R5U4
+notice: scratch-relaunch ships mode=local-only while the standing posture for relaunch-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned scratch-relaunch harness=codex kind=ship mode=local-only yolo=off window=primary:fm-scratch-relaunch worktree=/var/tmp/treehouse/.treehouse/relaunch-probe-8e2eea/1/relaunch-probe
+• Local scratch verification is ready.
+  fixture default · ~/treehouse/.treehouse/relaunch-probe-8e2eea/1/relaunch-probe
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.n9R5U4
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.n9R5U4
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+notice: scratch-relaunch ships mode=local-only while the standing posture for relaunch-probe is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+relaunched scratch-relaunch harness=codex from=codex model=default effort=default backend=tmux endpoint=primary:fm-scratch-relaunch worktree=/var/tmp/treehouse/.treehouse/relaunch-probe-8e2eea/1/relaunch-probe
+Recorded tasktmp=/tmp/fm-scratch-relaunch
+Native Codex PID 3448 cwd /var/tmp/treehouse/.treehouse/relaunch-probe-8e2eea/1/relaunch-probe
+TMPDIR=/tmp/fm-scratch-relaunch
+TMP=/tmp/fm-scratch-relaunch
+TEMP=/tmp/fm-scratch-relaunch
+GOTMPDIR=/tmp/fm-scratch-relaunch/gotmp
+mode 0700  /tmp/fm-scratch-relaunch
+mode 0700  /tmp/fm-scratch-relaunch/gotmp
+Python mkdtemp: /tmp/fm-scratch-relaunch/tmprkuliyl5
+existing legacy scratch payload
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /tmp/fm-lab.n9R5U4
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+teardown: reaping leaked worktree process(es) for scratch-relaunch: 617 3448
+teardown: force-killing leaked worktree process(es) for scratch-relaunch: 617
+🌳 Worktree returned to pool.
+Backlog: scratch-relaunch just finished (this home keeps no markdown backlog at /tmp/fm-lab.n9R5U4/data/backlog.md). Update /tmp/fm-lab.n9R5U4/data/backlog.md - move scratch-relaunch to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+teardown: removed scratch /tmp/fm-scratch-relaunch
+teardown scratch-relaunch complete (window primary:fm-scratch-relaunch, worktree /var/tmp/treehouse/.treehouse/relaunch-probe-8e2eea/1/relaunch-probe)
+1796084212 removed /tmp/fm-scratch-relaunch
