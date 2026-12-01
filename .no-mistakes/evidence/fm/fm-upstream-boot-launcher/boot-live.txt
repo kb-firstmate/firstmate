@@ -1,0 +1,87 @@
+HEAD b8744fa19e3941a0d7447293108a868db3945aa7
+2.1.333 (Claude Code)
+herdr 0.9.5
+
+[09:36:14] Prepared and provisioned real Herdr session fm-lab-boot-30-25163
+{"session":"fm-lab-boot-30-25163","running":true,"protocol":22}
+
+[09:36:14] Explicit home backend rejects ambient Herdr override
+home backend must be herdr
+Exit status 1
+
+[09:36:14] Malformed and unsafe live PID locks fail closed
+refused: primary lock is unknown; inspect {run-worktree}/.boot-live.2gjYkH/fm-lab.U55WKc/state/.lock
+Exit status 1
+refused: primary lock is unknown; inspect {run-worktree}/.boot-live.2gjYkH/fm-lab.U55WKc/state/.lock
+Exit status 1
+
+[09:36:14] Real activation lock contention succeeds without launching
+stand-down: boot activation already running
+Exit status 0
+
+[09:36:14] Missing flock fails with its own exit status
+{run-worktree}/.boot-live.2gjYkH/fm-lab.U55WKc/config/monitoring-autostart/launch.sh: line 69: flock: command not found
+Exit status 127
+
+[09:36:14] A recorded attempt for the current boot blocks retry
+refused: this boot already attempted a primary launch; inspect {run-worktree}/.boot-live.2gjYkH/fm-lab.U55WKc/config/monitoring-autostart/attempt
+Exit status 1
+Herdr calls from the refused and contended launcher runs: zero
+registered: state/boot-probe.check.sh
+
+[09:36:14] Start launcher with a stale PID, whitespace in backend config, and trailing home slashes
+
+[09:36:15] Confirmed Claude trust for the disposable checkout
+ready: primary=478 watcher=5013 beat=1796117844 boot=8cc02202-f63d-40a2-bf92-f79ccf60d92e pane=w1:p1
+Launcher exit status 0
+8cc02202-f63d-40a2-bf92-f79ccf60d92e
+started=2026-12-01T19:36:14+10:00
+session=fm-lab-boot-30-25163
+pane=w1:p1
+primary=478
+watcher=5013
+first_observed_beat_epoch=1796117844
+ready_at=2026-12-01T19:37:24+10:00
+    478 claude
+   5013 bash
+
+[09:37:25] Repeat activation stands down with one boot workspace and an unchanged attempt
+stand-down: primary pid=478 already owns {run-worktree}/.boot-live.2gjYkH/fm-lab.U55WKc
+Exit status 0
+Boot workspaces before and after repeat activation: ["w1"]
+
+[09:37:25] Trigger registered synthetic condition after initial ready
+Observed wake queue row: 1796117849	1	check	{run-worktree}/.boot-live.2gjYkH/fm-lab.U55WKc/state/boot-probe.check.sh	check: {run-worktree}/.boot-live.2gjYkH/fm-lab.U55WKc/state/boot-probe.check.sh: BOOT-LAB-SYNTHETIC-CHECK: synthetic condition cleared
+Same Claude primary 478, original watcher 5013, successor watcher 7940, successor beat 1796117856
+Pending synthetic wake rows after Claude handles it: 0
+
+[09:37:37] Final real Claude pane
+● Captain, the home is restored. The session holds the home lock, so I ran in normal supervision mode.
+
+  - Recorded work: none. No work items, no work under way, no orphaned status logs, and no away or quiet record. There
+    was nothing to reconcile and I started no new work.
+  - Startup network checks: finished cleanly with no problems. GitHub auth, secondmate sync, handoff delivery and
+    project clone refresh all passed.
+  - Watcher: the digest flagged it as down, but the Stop hook re-arms monitoring at the end of this turn, so I did not
+    arm anything by hand.
+  - One item for you: treehouse is outdated (installed 2.3.0, requires 3.0.1). Run treehouse update when convenient. I
+    left it alone because it wasn't part of the restore.
+
+✻ Cogitated for 12s · done 7:37 PM
+
+● Stop hook feedback
+
+  Ran 2 shell commands
+
+● Captain, the wake is handled and acknowledged. It was a synthetic boot-probe check reporting that its test condition
+  had cleared. It concerns no project work, and no recorded work changed, so there was nothing to act on.
+
+✻ Crunched for 6s · done 7:37 PM
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ auto mode on (shift+tab to cycle)
+
+[09:37:39] Guarded Herdr teardown succeeded with fleet-state tripwire unchanged
+Isolated driver exit status 0
